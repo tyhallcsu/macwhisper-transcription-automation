@@ -47,7 +47,7 @@ jobs:
           shellcheck -S warning --format=gcc "${files[@]}"
 
       - name: markdownlint
-        uses: DavidAnson/markdownlint-cli2-action@v24
+        uses: DavidAnson/markdownlint-cli2-action@v25
         with:
           globs: |
             **/*.md
