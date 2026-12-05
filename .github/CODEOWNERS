@@ -1,6 +1,5 @@
 # Default reviewer for everything.
-* @tyhallcsu
-
+* @tyhallcsu @essremodel
 # CI / release surface needs extra care.
 /.github/ @tyhallcsu
 /scripts/ @tyhallcsu
