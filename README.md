@@ -78,6 +78,18 @@ The current script auto-selects the first working engine. If MacWhisper's bundle
 
 ## Quick Start
 
+### Verify the release archive
+
+Download the versioned `.tar.gz` asset and `SHA256SUMS.txt` from [the latest release](https://github.com/tyhallcsu/macwhisper-transcription-automation/releases/latest) into the same directory. Use the named archive attached by the release workflow. GitHub’s automatic source archives have different checksums.
+
+```bash
+shasum -a 256 -c SHA256SUMS.txt
+```
+
+Check for `OK`, extract the archive, then open the extracted project folder in Terminal. Use a short synthetic recording for the first test and verify the destination before processing a real call.
+
+### Set up the workflow
+
 ```sh
 git clone git@github.com:tyhallcsu/macwhisper-transcription-automation.git
 cd macwhisper-transcription-automation
